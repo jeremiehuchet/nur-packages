@@ -1,47 +1,47 @@
 {
   "owner": "kubermatic",
   "repo": "kubeone",
-  "version": "v1.15.1",
+  "version": "v1.15.2",
   "assets": {
-    "kubeone_1.15.1_checksums.txt": {
-      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.1/kubeone_1.15.1_checksums.txt",
-      "hash": "sha256-V4+3oz9gmp36EQLY0Zdkd02JBcYdCAfZJHAfZACzH68="
+    "kubeone_1.15.2_checksums.txt": {
+      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.2/kubeone_1.15.2_checksums.txt",
+      "hash": "sha256-77wPUs4pE4kzS+ytjDS+lwMySrhm9D23lo+vjI5jcSE="
     },
-    "kubeone_1.15.1_checksums.txt.sigstore.json": {
-      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.1/kubeone_1.15.1_checksums.txt.sigstore.json",
-      "hash": "sha256-EI6KcDFRyYAhHdp2+ahNd0MV6JRsddhZE0qOr+51ppk="
+    "kubeone_1.15.2_checksums.txt.sigstore.json": {
+      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.2/kubeone_1.15.2_checksums.txt.sigstore.json",
+      "hash": "sha256-kxKTOz3egD6GaGyP4ek0HUykjyBU+kal1vBmuW1xA24="
     },
-    "kubeone_1.15.1_darwin_amd64.sbom.spdx.json": {
-      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.1/kubeone_1.15.1_darwin_amd64.sbom.spdx.json",
-      "hash": "sha256-w45CjYLJlHUe+vIYENjfB3SUNy50SDwtqbbaGBzSSRg="
+    "kubeone_1.15.2_darwin_amd64.sbom.spdx.json": {
+      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.2/kubeone_1.15.2_darwin_amd64.sbom.spdx.json",
+      "hash": "sha256-EWqUJ+BRTKQVaUHMxoT/q1pkKqVLjPuvln5CmB0UNLo="
     },
-    "kubeone_1.15.1_darwin_amd64.zip": {
-      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.1/kubeone_1.15.1_darwin_amd64.zip",
-      "hash": "sha256-UImWmpbu+jSOa4rOv2JZEHJ8fzImLvAKRhgInBl1iE8="
+    "kubeone_1.15.2_darwin_amd64.zip": {
+      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.2/kubeone_1.15.2_darwin_amd64.zip",
+      "hash": "sha256-2ttaP1EpIAO5iMZ0F73DBWZfuLtyjQai2ip4NPujRbI="
     },
-    "kubeone_1.15.1_darwin_arm64.sbom.spdx.json": {
-      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.1/kubeone_1.15.1_darwin_arm64.sbom.spdx.json",
-      "hash": "sha256-+ojcWemG4YMnx6Vhl242aizh5ypBOCNrAZLzsWzuzs8="
+    "kubeone_1.15.2_darwin_arm64.sbom.spdx.json": {
+      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.2/kubeone_1.15.2_darwin_arm64.sbom.spdx.json",
+      "hash": "sha256-P8BgbEl05zljTXrAOgX5Y2G+PrEXcJvz/fWadRTERB0="
     },
-    "kubeone_1.15.1_darwin_arm64.zip": {
-      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.1/kubeone_1.15.1_darwin_arm64.zip",
-      "hash": "sha256-rmEg5C7x2IxeQoHDFZOHxEd7mkimo6GCi9FFe+b6Zmc="
+    "kubeone_1.15.2_darwin_arm64.zip": {
+      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.2/kubeone_1.15.2_darwin_arm64.zip",
+      "hash": "sha256-5jB1hlXAJADd9PYAHWXuqw3L60FbFuGNHWWFAJRMjbA="
     },
-    "kubeone_1.15.1_linux_amd64.sbom.spdx.json": {
-      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.1/kubeone_1.15.1_linux_amd64.sbom.spdx.json",
-      "hash": "sha256-TyEDUDSg8aZS98xcFBfQYFKYZLA5X6BBYBMScs9Ffoc="
+    "kubeone_1.15.2_linux_amd64.sbom.spdx.json": {
+      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.2/kubeone_1.15.2_linux_amd64.sbom.spdx.json",
+      "hash": "sha256-H0EIgMsqk9qaW9Mt035DvzedTnSMKQnm43mj/GcyZ+c="
     },
-    "kubeone_1.15.1_linux_amd64.zip": {
-      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.1/kubeone_1.15.1_linux_amd64.zip",
-      "hash": "sha256-8eL9zzkgXmlesGJj2la+2UOfkFJuQQzGKLVzJ6Y8fc0="
+    "kubeone_1.15.2_linux_amd64.zip": {
+      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.2/kubeone_1.15.2_linux_amd64.zip",
+      "hash": "sha256-DslpbS0IajjfNT67d9WxobSkUTv++TSq6lmCjnm7Qk4="
     },
-    "kubeone_1.15.1_linux_arm64.sbom.spdx.json": {
-      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.1/kubeone_1.15.1_linux_arm64.sbom.spdx.json",
-      "hash": "sha256-E0TsJjEmOlaiHGKJrctmFMHkwwM1vuZqoGR827TSx9Q="
+    "kubeone_1.15.2_linux_arm64.sbom.spdx.json": {
+      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.2/kubeone_1.15.2_linux_arm64.sbom.spdx.json",
+      "hash": "sha256-M2boN+Dm6NF3/8MVSwYxn5Lm9ihx33DhAmziH7iuRok="
     },
-    "kubeone_1.15.1_linux_arm64.zip": {
-      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.1/kubeone_1.15.1_linux_arm64.zip",
-      "hash": "sha256-HGCF6YAHBSdajySrn6pqGCa4c1zK/ZkkrHs6V9uOaHk="
+    "kubeone_1.15.2_linux_arm64.zip": {
+      "url": "https://github.com/kubermatic/kubeone/releases/download/v1.15.2/kubeone_1.15.2_linux_arm64.zip",
+      "hash": "sha256-7BujKQ25VYE1f5Z/ga92yJCW6dsnaoaObPBvTqT72RM="
     }
   }
 }
