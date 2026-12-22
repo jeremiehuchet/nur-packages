@@ -2,7 +2,7 @@
   "renovate:datasource": "github-tags",
   "owner": "nix-community",
   "repo": "nix-direnv",
-  "version": "3.2.0",
-  "rev": "7a8340f7478661c9a28b9014d0575a171f49dbce",
-  "hash": "sha256-dNJeSRuuqA2avtLpTse7mTTmnYdVnC5BxRsofuLXiqE="
+  "version": "4.0.0",
+  "rev": "410015d487553b0ae84e407309911cb5dbe4c34a",
+  "hash": "sha256-ERJUdGOXMI1LWmmEzhENoB98qaOlGB2BgHo/Mzd3/1s="
 }
